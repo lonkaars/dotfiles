@@ -44,5 +44,8 @@
 			"filetypes": ["swift"]
 		}
 	},
-	"java.import.gradle.java.home": "/usr/lib/jvm/java-17-openjdk"
+  "java.import.gradle.java.home": "/usr/lib/jvm/java-17-openjdk",
+  "json.schemaDownload.trustedDomains": {
+    "https://www.schemastore.org": true
+  }
 }
