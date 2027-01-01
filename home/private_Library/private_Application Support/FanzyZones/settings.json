@@ -1,0 +1,17 @@
+{
+  "activeLayoutId" : "builtin.quarters",
+  "gap" : 0,
+  "highlightColor" : {
+    "blue" : 1,
+    "green" : 1,
+    "red" : 1
+  },
+  "keyboardShortcutsEnabled" : false,
+  "modifiers" : [
+    "option"
+  ],
+  "overlayOpacity" : 0.1,
+  "padding" : 0,
+  "showZoneNumbers" : false,
+  "snapMode" : "modifier"
+}

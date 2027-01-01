@@ -4,5 +4,5 @@ match user git host pipeframe.xyz
 host *
 	warnweakcrypto no
 
-host router.lan
+host vuilnisman.local
 	user admin
